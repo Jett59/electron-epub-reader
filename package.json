@@ -20,7 +20,7 @@
   "homepage": "https://github.com/Jett59/electron-epub-reader#readme",
   "devDependencies": {
     "@types/node": "^24.10.1",
-    "electron": "^39.1.2",
+    "electron": "^39.8.3",
     "esbuild": "0.27.2",
     "typescript": "^5.9.3"
   },
